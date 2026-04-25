@@ -23,12 +23,7 @@
             var audio = document.getElementById("myAudio");
             audio.play();
             document.querySelector('.instruction').innerHTML = "正在播放...<br>海";
-        };
-        window.onload = function() {
-            var msg = new SpeechSynthesisUtterance('網頁已載入，請點擊螢幕任何地方聽引導');
-            msg.lang = 'zh-TW';
-            window.speechSynthesis.speak(msg);
-        };
+        }
     </script>
 </body>
 </html>
